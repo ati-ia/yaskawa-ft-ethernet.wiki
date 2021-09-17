@@ -4,7 +4,7 @@
   - [2. Utility](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/2.-Utility)
   - [3. Programming Panel](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/3.-Programming-Panel)
 
-- Motoplus
+- MotoPlus
   - [0. Prerequisites](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/0.-Prerequisites)
   - [1. Robot Variable Mapping](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/1.-Robot-Variable-Mapping)
   - [3. Process Flow](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/3.-Process-Flow)

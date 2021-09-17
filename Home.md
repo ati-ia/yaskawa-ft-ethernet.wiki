@@ -1,1 +1,1 @@
-Welcome to the yaskawa-netfts wiki!
+Welcome to the yaskawa-ft-ethernet wiki!

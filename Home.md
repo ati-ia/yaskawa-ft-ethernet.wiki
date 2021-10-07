@@ -9,7 +9,7 @@ Welcome to the yaskawa-ft-ethernet wiki!
   ### [3. Programming Panel](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/3.-Programming-Panel)
 
 ## MotoPlus
-  ### [0. Prerequisites](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/0.-Prerequisites)
-  ### [1. Robot Variable Mapping](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/1.-Robot-Variable-Mapping)
-  ### [3. Process Flow](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/3.-Process-Flow)
-  ### [4. Tasks](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/4.-Tasks)
+  ### [0. Quick Start](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/0.-MP-Quick-Start)
+  ### [1. Introduction](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/1.-MP-Introduction)
+  ### [2. Prerequisites](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/2.-MP-Prerequisites)
+  ### [3. Robot Variable Mapping](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/3.-MP-Robot-Variable-Mapping)

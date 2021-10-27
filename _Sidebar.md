@@ -1,12 +1,12 @@
 - Extension
-  - [0. Quick Start](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/0.-Quick-Start)
-  - [1. Introduction](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/1.-Introduction)
-  - [2. Utility](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/2.-Utility)
-  - [3. Programming Panel](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/3.-Programming-Panel)
+  - [Quick Start](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/0.-Quick-Start)
+  - [Introduction](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/1.-Introduction)
+  - [Utility](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/2.-Utility)
+  - [Programming Panel](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/3.-Programming-Panel)
 
 - MotoPlus
-  - [0. Quick Start](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/0.-MP-Quick-Start)
-  - [1. Introduction](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/1.-MP-Introduction)
-  - [2. Prerequisites](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/2.-MP-Prerequisites)
-  - [3. Robot Variable Mapping](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/3.-MP-Robot-Variable-Mapping)
+  - [Quick Start](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/0.-MP-Quick-Start)
+  - [System Requirements](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/2.-MP-Prerequisites)
+  - [Introduction](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/1.-MP-Introduction)
+  - [Robot Variable Mapping](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/3.-MP-Robot-Variable-Mapping)
  

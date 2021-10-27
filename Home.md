@@ -10,6 +10,9 @@ Welcome to the yaskawa-ft-ethernet wiki!
 
 ## MotoPlus
   ### [0. Quick Start](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/0.-MP-Quick-Start)
-  ### [1. Introduction](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/1.-MP-Introduction)
-  ### [2. Prerequisites](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/2.-MP-Prerequisites)
+  ### [1. System Requirements](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/1.-MP-System-Requirements)
+  ### [2. Introduction](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/2.-MP-Introduction)
   ### [3. Robot Variable Mapping](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/3.-MP-Robot-Variable-Mapping)
+
+
+ 

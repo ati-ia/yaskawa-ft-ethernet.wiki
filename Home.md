@@ -2,7 +2,7 @@ Welcome to the yaskawa-ft-ethernet wiki!
 
 # YIP
 
-## Extension
+## Smart Pendant Extension
   ### [0. Quick Start](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/0.-Quick-Start)
   ### [1. Introduction](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/1.-Introduction)
   ### [2. Utility](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/2.-Utility)

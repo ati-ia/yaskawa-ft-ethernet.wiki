@@ -8,7 +8,7 @@ Welcome to the yaskawa-ft-ethernet wiki!
   ### [2. Utility](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/2.-Utility)
   ### [3. Programming Panel](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/3.-Programming-Panel)
 
-## MotoPlus
+## MotoPlus Application
   ### [0. Quick Start](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/0.-MP-Quick-Start)
   ### [1. System Requirements](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/1.-MP-System-Requirements)
   ### [2. Introduction](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/2.-MP-Introduction)

@@ -5,7 +5,7 @@ This `ati-ia/yaskawa-ft-ethernet` repository contains a Smart Pendant YIP as wel
 
 More info: www.ati-ia.com/YaskawaFTSW
 ## Introduction
-### [Overall Intro](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/0.-Intro)
+### See repository [README](https://github.com/ati-ia/yaskawa-ft-ethernet)
 
 ## Setup
 

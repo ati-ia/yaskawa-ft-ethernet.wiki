@@ -1,16 +1,20 @@
 Welcome to the yaskawa-ft-ethernet wiki!
 
 # ATI Ethernet Force/Torque Sensors for Yaskawa Robots
+
 This `ati-ia/yaskawa-ft-ethernet` repository contains a Smart Pendant YIP as well as a standalone MotoPlus Application and robot jobs. These software tools integrate data from ATI's Ethernet-based force/torque sensors into the robot variables. They also help the user to use this F/T data in robot programs. Read this Wiki for system requirements, install instructions, and other software documentation.
 
 More info: www.ati-ia.com/YaskawaFTSW
+
 ## Introduction
-#### Refer to the repository [README](https://github.com/ati-ia/yaskawa-ft-ethernet).
+
+#### Refer to the repository [README](https://github.com/ati-ia/yaskawa-ft-ethernet)
 
 ## Setup
 
 #### [1. F/T Sensor System Overview](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/1.-FT-Sensor-System-Overview)  
- #### [2. Mechanical Installation](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/2.-Mechanical-Installation)
+
+#### [2. Mechanical Installation](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/2.-Mechanical-Installation)
 
 #### [3. Wiring Installation](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/3.-Wiring-Installation)
 
@@ -40,8 +44,11 @@ More info: www.ati-ia.com/YaskawaFTSW
   #### [1. MotoPlus Quick Start](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/1.-MotoPlus-Quick-Start)
 
 ### General Operation
+
   #### [0. Robot Variable Mapping](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/0.-Robot-Variable-Mapping)
+
   #### [1. Jobs](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/1.-Jobs)
+
   #### [2. Troubleshooting](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/2.-Troubleshooting)
 
 

@@ -5,46 +5,46 @@ This `ati-ia/yaskawa-ft-ethernet` repository contains a Smart Pendant YIP as wel
 
 More info: www.ati-ia.com/YaskawaFTSW
 ## Introduction
-#### See repository [README](https://github.com/ati-ia/yaskawa-ft-ethernet)
+### [Overall Intro](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/0.-Intro)
 
 ## Setup
 
-#### [1. F/T Sensor System Overview](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/System-Setup/1.-FT-Sensor-System-Overview)
+#### [1. F/T Sensor System Overview](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/Setup1-FT-Sensor-System-Overview)   
 
- #### [2. Mechanical Installation](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/System-Setup/2.-Mechanical-Installation)
+ #### [2. Mechanical Installation](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/Setup2-Mechanical-Installation)
 
-#### [3. Wiring Installation](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/System-Setup/3.-Wiring-Installation)
+#### [3. Wiring Installation](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/Setup3-Wiring-Installation)
 
-#### [4. Yaskawa Robot Setup](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/System-Setup/4.-Yaskawa-Robot-Setup) 
+#### [4. Yaskawa Robot Setup](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/Setup4-Yaskawa-Robot-Setup) 
 
-#### [5. Ethernet F/T Sensor Setup](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/System-Setup/5.-Ethernet-FT-Sensor-Setup)
+#### [5. Ethernet F/T Sensor Setup](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/Setup5-Ethernet-FT-Sensor-Setup)
 
-#### [4. Download & Install Software for Robot](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/System-Setup/6.-Download-&-Install-Software-for-Robot)
+#### [4. Download & Install Software for Robot](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/Setup6-Download-&-Install-Software-for-Robot)
   
 
 ## Operation
 
 ### Smart Pendant Extension Operation
 
-  #### [0. Introduction](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/System-Operation/1.-Ext-Introduction)
+  #### [0. Introduction](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/Ext0-Introduction)
 
-  #### [1. Quick Start](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/System-Operation/1.-Ext-Quick-Start)
+  #### [1. Quick Start](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/Ext1-Quick-Start)
 
-  #### [2. Utility](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/System-Operation/2.-Ext-Utility)
+  #### [2. Utility](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/System-Operation/Ext2-Utility)
 
-  #### [3. Programming Panel](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/System-Operation/3.-Ext-Programming-Panel)
+  #### [3. Programming Panel](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/Ext3-Programming-Panel)
 
 ### MotoPlus Application Operation
 
-  #### [0. MotoPlus Introduction](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/System-Operation/MotoPlus/0.-MP-Introduction)
+  #### [0. MotoPlus Introduction](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/MP0-Introduction)
 
-  #### [1. MotoPlus Quick Start](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/System-Operation/MotoPlus/1.-MP-Quick-Start)
+  #### [1. MotoPlus Quick Start](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/MP1-Quick-Start)
 
-  #### [2. Robot Variable Mapping](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/System-Operation/MotoPlus/2.-MP-Robot-Variable-Mapping)
+  #### [2. Robot Variable Mapping](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/MP2-Robot-Variable-Mapping)
 
 ### General Operation
-  #### [1. Jobs](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/System-Operation/General/1.-Gen-Jobs)
-  #### [2. Troubleshooting](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/System-Operation/General/1.-Gen-Troubleshooting)
+  #### [1. Jobs](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/Gen1-Jobs)
+  #### [2. Troubleshooting](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/Gen2-Troubleshooting)
 
 
  

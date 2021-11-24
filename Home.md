@@ -25,13 +25,13 @@ More info: www.ati-ia.com/YaskawaFTSW
 
 ### Smart Pendant Extension Operation
 
-  #### [0. Introduction](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/0.-Extension-Introduction)
+  #### [0. Smart Pendant Extension Introduction](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/0.-Extension-Introduction)
 
-  #### [1. Quick Start](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/1.-Extension-Quick-Start)
+  #### [1. Smart Pendant Extension Quick Start](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/1.-Extension-Quick-Start)
 
-  #### [2. Utility](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/System-Operation/2.-Extension-Utility)
+  #### [2. Smart Pendant Extension: Utility](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/2.-Extension-Utility)
 
-  #### [3. Programming Panel](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/3.-Extension-Programming-Panel)
+  #### [3. Smart Pendant Extension: Programming Panel](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/3.-Extension-Programming-Panel)
 
 ### MotoPlus Application Operation
 

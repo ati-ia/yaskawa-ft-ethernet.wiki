@@ -2,7 +2,9 @@ Welcome to the yaskawa-ft-ethernet wiki!
 
 # ATI Ethernet Force/Torque Sensors for Yaskawa Robots
 
-This `ati-ia/yaskawa-ft-ethernet` repository contains a Smart Pendant YIP as well as a standalone MotoPlus Application and robot jobs. These software tools integrate data from ATI's Ethernet-based force/torque sensors into the robot variables. They also help the user to use this F/T data in robot programs. Read this Wiki for system requirements, install instructions, and other software documentation.
+This `ati-ia/yaskawa-ft-ethernet` repository contains a Smart Pendant YIP as well as a standalone MotoPlus Application and robot jobs. These software tools integrate data from ATI's Ethernet-based force/torque sensors into the robot variables. They also help the user to use this F/T data in robot programs. Note: Although this Application writes Force and Torque data to the robot variables in real time, this data cannot be integrated into other Yaskawa force control or motion control software options such as MotoFit or Sensor Function.
+
+Read this Wiki for system requirements, install instructions, and other software documentation. Click Code > Download Zip to download files.
 
 More info: www.ati-ia.com/YaskawaFTSW
 

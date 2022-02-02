@@ -1,10 +1,10 @@
 - SETUP
- - [1. F/T Sensor System Overview](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/1.-FT-Sensor-System-Overview)  
- - [2. Mechanical Installation](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/2.-Mechanical-Installation)
- - [3. Wiring Installation](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/3.-Wiring-Installation)
- - [4. Yaskawa Robot Setup](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/4.-Yaskawa-Robot-Setup) 
- - [5. Ethernet F/T Sensor Setup](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/5.-Ethernet-FT-Sensor-Setup)
- - [4. Download & Install Software for Robot](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/6.-Download-&-Install-Software-for-Robot)
+  - [1. F/T Sensor System Overview](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/1.-FT-Sensor-System-Overview)  
+  - [2. Mechanical Installation](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/2.-Mechanical-Installation)
+  - [3. Wiring Installation](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/3.-Wiring-Installation)
+  - [4. Yaskawa Robot Setup](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/4.-Yaskawa-Robot-Setup) 
+  - [5. Ethernet F/T Sensor Setup](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/5.-Ethernet-FT-Sensor-Setup)
+  - [4. Download & Install Software for Robot](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/6.-Download-&-Install-Software-for-Robot)
 
 - OPERATION
   - Smart Pendant Extension Operation

@@ -21,3 +21,6 @@
     - [0. Robot Variable Mapping](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/0.-Robot-Variable-Mapping)
     - [1. Jobs](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/1.-Jobs)
     - [2. Troubleshooting](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/2.-Troubleshooting)
+	
+- APPLICATIONS
+  - [Example Applications](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/ExampleApplications)

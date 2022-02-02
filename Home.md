@@ -54,5 +54,5 @@ More info: www.ati-ia.com/YaskawaFTSW
   #### [2. Troubleshooting](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/2.-Troubleshooting)
 
 ## Applications
-  ### [Example Applications](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/ExampleApplications)
+  #### [Example Applications](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/ExampleApplications)
  

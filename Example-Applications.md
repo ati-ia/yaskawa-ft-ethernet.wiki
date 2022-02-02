@@ -1,5 +1,3 @@
-# Example Applications
-
 ATI has developed example applications using the Ethernet F/T MotoPlus Application and Smart Pendant Extension. These applications are intended for reference purposes. Exact programming will depend on your specific application, parts, and tooling. 
 
 For more basic example jobs which do *not* require specific tooling, refer to the [Demo Jobs](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/1.-Jobs#demo-jobs) installed with the YIP.

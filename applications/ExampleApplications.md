@@ -10,9 +10,11 @@ To speak with an ATI Robotic Applications Engineer about these or other applicat
 
 In this application, a sheet of glass is inserted into a frame and then pressed flat into a layer of liquid adhesive. Data from the ATI F/T sensor is used throughout the application to dictate the robot’s movement and ensure that the glass is inserted properly.
 - <details><summary>Click Here to Expand Image: Application Setup</summary>
+ 
   ![image](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/applications/glassLeveling.png)
+ 
   </details>
 - Video: *Vimeo link coming soon*
-- Report: [Glass Leveling Report](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/applications/YASKAWA-Glass-Leveling-Report.pdf)
+- Report: [Glass Leveling Report](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/applications/Glass-Leveling-Report.pdf)
 - Robot Job: [Glass Demo Job](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/applications/ATI-GLASS-DEMO.JBI)
   - CAUTION: This robot job contains motion! Use for reference only.

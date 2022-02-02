@@ -23,4 +23,4 @@
     - [2. Troubleshooting](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/2.-Troubleshooting)
 	
 - APPLICATIONS
-  - [Example Applications](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/ExampleApplications)
+  - [Example Applications](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/Example-Applications)

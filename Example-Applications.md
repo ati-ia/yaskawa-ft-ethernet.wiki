@@ -12,7 +12,7 @@ In this application, a sheet of glass is inserted into a frame and then pressed 
   ![image](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/applications/glassLeveling.png)
  
   </details>
-- Watch Video: *Vimeo link coming soon*
+- Watch Video: https://www.youtube.com/watch?v=kR9X_pDadko
 - Download Report: [Glass Leveling Report](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/applications/Glass-Leveling-Report.pdf)
 - View or Download Robot Job: [Glass Demo Job](https://github.com/ati-ia/yaskawa-ft-ethernet/wiki/applications/ATI-GLASS-DEMO.JBI)
   - CAUTION: This robot job contains motion! Use for reference only.
